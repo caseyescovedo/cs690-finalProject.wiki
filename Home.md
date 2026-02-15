@@ -36,10 +36,10 @@ Build an easy to use software program that helps track vendors, volunteers, and 
 > * [FR8: edit location](https://github.com/caseyescovedo/cs690-finalProject/issues/8)
 > * [FR9: delete location](https://github.com/caseyescovedo/cs690-finalProject/issues/9)
 * UC4: Track Budget
-> * [FR14: add budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/16)
-> * [FR15: edit budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/17)
-> * [FR16: delete budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/18)
-> * [FR17: See overall budget](https://github.com/caseyescovedo/cs690-finalProject/issues/19)
+> * [FR10: add budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/16)
+> * [FR11: edit budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/17)
+> * [FR12: delete budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/18)
+> * [FR13: See overall budget](https://github.com/caseyescovedo/cs690-finalProject/issues/19)
 
 ## Non functional requirements
 * [App should be easy to use](https://github.com/caseyescovedo/cs690-finalProject/issues/14)
