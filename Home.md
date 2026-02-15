@@ -23,23 +23,28 @@ As Maya reflects on the day, she feels excited about the festival but overwhelme
 Build an easy to use software program that helps track vendors, volunteers, and scheduling for running events.
 
 ## Use Cases and Functional Requirements
-* Hold meetings with vendors
-> * [create meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/1)
-> * [edit meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/2)
-> * [delete meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/3)
-> * [confirm participant](https://github.com/caseyescovedo/cs690-finalProject/issues/4)
-* Show notes related to vendors
-> * [add note](https://github.com/caseyescovedo/cs690-finalProject/issues/5)
-> * [delete note](https://github.com/caseyescovedo/cs690-finalProject/issues/6)
-* Track sponsor booth location
-> * [assign location](https://github.com/caseyescovedo/cs690-finalProject/issues/7)
-> * [edit location](https://github.com/caseyescovedo/cs690-finalProject/issues/8)
-> * [delete location](https://github.com/caseyescovedo/cs690-finalProject/issues/9)
-* Manage schedule
-> * [add event/meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/10)
-> * [edit event/meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/11)
-> * [delete meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/12)
-> * s[how full schedule](https://github.com/caseyescovedo/cs690-finalProject/issues/13)
+* UC1: Hold meetings with vendors
+> * [FR1: create meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/1)
+> * [FR2: edit meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/2)
+> * [FR3: delete meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/3)
+> * [FR4: confirm participant](https://github.com/caseyescovedo/cs690-finalProject/issues/4)
+* UC2: Show notes related to vendors
+> * [FR5: add note](https://github.com/caseyescovedo/cs690-finalProject/issues/5)
+> * [FR6: delete note](https://github.com/caseyescovedo/cs690-finalProject/issues/6)
+* UC3: Track sponsor booth location
+> * [FR7: assign location](https://github.com/caseyescovedo/cs690-finalProject/issues/7)
+> * [FR8: edit location](https://github.com/caseyescovedo/cs690-finalProject/issues/8)
+> * [FR9: delete location](https://github.com/caseyescovedo/cs690-finalProject/issues/9)
+* UC4: Manage schedule
+> * [FR10: add event/meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/10)
+> * [FR11: edit event/meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/11)
+> * [FR12: delete meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/12)
+> * [FR13: show full schedule](https://github.com/caseyescovedo/cs690-finalProject/issues/13)
+* UC5: Track Budget
+> * [FR14: add budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/16)
+> * [FR15: edit budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/17)
+> * [FR16: delete budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/18)
+> * [FR17: See overall budget](https://github.com/caseyescovedo/cs690-finalProject/issues/19)
 
 ## Non functional requirements
 * [App should be easy to use](https://github.com/caseyescovedo/cs690-finalProject/issues/14)
