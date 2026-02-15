@@ -23,7 +23,7 @@ As Maya reflects on the day, she feels excited about the festival but overwhelme
 Build an easy to use software program that helps track vendors, volunteers, and scheduling for running events.
 
 ## Use Cases
-* Confirm vendor involvement
+* Confirm meetings with vendors
 * Show notes related to tasks
 * App should be easy to use through minimal clicks
 * Track sponsor booth location
