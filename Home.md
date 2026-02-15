@@ -7,7 +7,7 @@ Morning
 Maya checks her calendar to prepare for the upcoming neighborhood festivalshe’sorganizing. She notices a meeting reminder with the food vendors but realizes shehasn’tconfirmed all their participation yet. “Did I follow up with the bakery?”shewonders.
 
 Late Morning
-During a phone call with a volunteer, Maya jots down notes about thedecorationsupplies needed for the event. She realizes she already wrote similar notes last week butcan’tfind where she put them. “If I had one place to organize everything, this would be so much easier,” she mutters.
+During a phone call with a volunteer, Maya jots down notes about the decoration supplies needed for the event. She realizes she already wrote similar notes last week butcan’tfind where she put them. “If I had one place to organize everything, this would be so much easier,” she mutters.
 
 Lunch
 At lunch, Maya talks to her friend Ravi,who’smanaging a similar event in his neighborhood. “I use a tool to track my tasks, the budget, and the volunteers,” he says. Maya thinks it sounds helpful but feels most tools are too complicated for her small event.
@@ -18,6 +18,13 @@ Maya gets a call from a sponsor asking for an update on their booth location and
 Evening
 As Maya reflects on the day, she feels excited about the festival but overwhelmed by all the moving parts. “If I had a simple system to track vendors, volunteers, and the schedule, I could focus more on making the event great,” she resolves.
 
-## Business Requirements
+## Business Requirement
 
 Build an easy to use software program that helps track vendors, volunteers, and scheduling for running events.
+
+## Use Cases
+* Confirm vendor involvement
+* Show notes related to tasks
+* App should be easy to use through minimal clicks
+* Track sponsor booth location
+* Create an edit a schedule
