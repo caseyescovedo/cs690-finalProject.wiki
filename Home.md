@@ -24,26 +24,26 @@ Build an easy to use software program that helps track vendors, volunteers, and 
 
 ## Use Cases and Functional Requirements
 * Hold meetings with vendors
-> * create meeting
-> * edit meeting
-> * delete meeting
-> * confirm participant
+> * [create meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/1)
+> * [edit meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/2)
+> * [delete meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/3)
+> * [confirm participant](https://github.com/caseyescovedo/cs690-finalProject/issues/4)
 * Show notes related to vendors
-> * add note
-> * delete note
+> * [add note](https://github.com/caseyescovedo/cs690-finalProject/issues/5)
+> * [delete note](https://github.com/caseyescovedo/cs690-finalProject/issues/6)
 * Track sponsor booth location
-> * assign location
-> * edit location
-> * delete location
+> * [assign location](https://github.com/caseyescovedo/cs690-finalProject/issues/7)
+> * [edit location](https://github.com/caseyescovedo/cs690-finalProject/issues/8)
+> * [delete location](https://github.com/caseyescovedo/cs690-finalProject/issues/9)
 * Manage schedule
-> * add event/meeting
-> * edit event/meeting
-> * delete meeting
-> * show full schedule
+> * [add event/meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/10)
+> * [edit event/meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/11)
+> * [delete meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/12)
+> * s[how full schedule](https://github.com/caseyescovedo/cs690-finalProject/issues/13)
 
 ## Non functional requirements
-* App should be easy to use
-* Info should be available in one place
+* [App should be easy to use](https://github.com/caseyescovedo/cs690-finalProject/issues/14)
+* [Info should be available in one place](https://github.com/caseyescovedo/cs690-finalProject/issues/15)
 
 
 
