@@ -24,7 +24,7 @@ Build an easy to use software program that helps track vendors, volunteers, and 
 
 ## Use Cases
 * Hold meetings with vendors
-> create meeting
+> * create meeting
 * Show notes related to vendors
 * Track sponsor booth location
 * Manage schedule
