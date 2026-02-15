@@ -35,12 +35,7 @@ Build an easy to use software program that helps track vendors, volunteers, and 
 > * [FR7: assign location](https://github.com/caseyescovedo/cs690-finalProject/issues/7)
 > * [FR8: edit location](https://github.com/caseyescovedo/cs690-finalProject/issues/8)
 > * [FR9: delete location](https://github.com/caseyescovedo/cs690-finalProject/issues/9)
-* UC4: Manage schedule
-> * [FR10: add event/meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/10)
-> * [FR11: edit event/meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/11)
-> * [FR12: delete meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/12)
-> * [FR13: show full schedule](https://github.com/caseyescovedo/cs690-finalProject/issues/13)
-* UC5: Track Budget
+* UC4: Track Budget
 > * [FR14: add budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/16)
 > * [FR15: edit budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/17)
 > * [FR16: delete budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/18)
