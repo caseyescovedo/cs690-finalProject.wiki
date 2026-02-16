@@ -41,10 +41,10 @@ Build an easy to use software program that helps track vendors, volunteers, and 
 > * [FR12: Delete budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/18)
 > * [FR13: View overall budget](https://github.com/caseyescovedo/cs690-finalProject/issues/19)
 * UC5: Coordinate Volunteers and Tasks
-> * [FR14: Enter a volunteer's information]
-> * [FR15: Assign Task to Volunteer]
-> * [FR16: Track Task Status (To be assigned, in progress, completed)]
-> * [FR17: View Volunteer Roster and associated tasks]
+> * [FR14: Enter a volunteer's information] (https://github.com/caseyescovedo/cs690-finalProject/issues/21)
+> * [FR15: Assign Task to Volunteer](https://github.com/caseyescovedo/cs690-finalProject/issues/20)
+> * [FR16: Track Task Status (To be assigned, in progress, completed)](https://github.com/caseyescovedo/cs690-finalProject/issues/22)
+> * [FR17: View Volunteer Roster and associated tasks](https://github.com/caseyescovedo/cs690-finalProject/issues/23)
 
 
 
