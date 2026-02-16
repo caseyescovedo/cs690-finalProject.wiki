@@ -24,22 +24,22 @@ Build an easy to use software program that helps track vendors, volunteers, and 
 
 ## Use Cases and Functional Requirements
 * UC1: Hold meetings with vendors
-> * [FR1: create meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/1)
-> * [FR2: edit meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/2)
-> * [FR3: delete meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/3)
-> * [FR4: confirm participant](https://github.com/caseyescovedo/cs690-finalProject/issues/4)
+> * [FR1: create meeting with a vendor](https://github.com/caseyescovedo/cs690-finalProject/issues/1)
+> * [FR2: Edit meeting details](https://github.com/caseyescovedo/cs690-finalProject/issues/2)
+> * [FR3: Delete a meeting](https://github.com/caseyescovedo/cs690-finalProject/issues/3)
+> * [FR4: Confirm or update participant](https://github.com/caseyescovedo/cs690-finalProject/issues/4)
 * UC2: Show notes related to vendors
-> * [FR5: add note](https://github.com/caseyescovedo/cs690-finalProject/issues/5)
-> * [FR6: delete note](https://github.com/caseyescovedo/cs690-finalProject/issues/6)
+> * [FR5: Add note (General, Vendor, or Task related)](https://github.com/caseyescovedo/cs690-finalProject/issues/5)
+> * [FR6: Delete note](https://github.com/caseyescovedo/cs690-finalProject/issues/6)
 * UC3: Track sponsor booth location
-> * [FR7: assign location](https://github.com/caseyescovedo/cs690-finalProject/issues/7)
-> * [FR8: edit location](https://github.com/caseyescovedo/cs690-finalProject/issues/8)
-> * [FR9: delete location](https://github.com/caseyescovedo/cs690-finalProject/issues/9)
+> * [FR7: Assign booth location to vendor](https://github.com/caseyescovedo/cs690-finalProject/issues/7)
+> * [FR8: Edit booth location](https://github.com/caseyescovedo/cs690-finalProject/issues/8)
+> * [FR9: Delete booth assignment location](https://github.com/caseyescovedo/cs690-finalProject/issues/9)
 * UC4: Track Budget
-> * [FR10: add budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/16)
-> * [FR11: edit budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/17)
-> * [FR12: delete budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/18)
-> * [FR13: See overall budget](https://github.com/caseyescovedo/cs690-finalProject/issues/19)
+> * [FR10: Add budget line item](https://github.com/caseyescovedo/cs690-finalProject/issues/16)
+> * [FR11: Edit budget details or items](https://github.com/caseyescovedo/cs690-finalProject/issues/17)
+> * [FR12: Delete budget item](https://github.com/caseyescovedo/cs690-finalProject/issues/18)
+> * [FR13: View overall budget](https://github.com/caseyescovedo/cs690-finalProject/issues/19)
 * UC5: Coordinate Volunteers and Tasks
 > * [FR14: Enter a volunteer's information]
 > * [FR15: Assign Task to Volunteer]
