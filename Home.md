@@ -55,6 +55,7 @@ Build an easy to use software program that helps track vendors, volunteers, and 
 * [App should be easy to use](https://github.com/caseyescovedo/cs690-finalProject/issues/14)
 * [Info should be available in one place](https://github.com/caseyescovedo/cs690-finalProject/issues/15)
 
+# Design
 
 [Domain Model](https://github.com/caseyescovedo/cs690-finalProject/wiki/Domain-Model)
 
