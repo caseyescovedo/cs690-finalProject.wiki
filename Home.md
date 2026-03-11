@@ -59,21 +59,9 @@ Build an easy to use software program that helps track vendors, volunteers, and 
 
 [Domain Model](https://github.com/caseyescovedo/cs690-finalProject/wiki/Domain-Model)
 
-Domain model is designed in Visual Paradigm Online and the final pictures put on a wiki page (3 pts)
-
-Domain model has at least 5 elements (class) (3 pts) corresponding to the domain (5pts) [it makes sense for the domain]
 
 [Activity Diagrams](https://github.com/caseyescovedo/cs690-finalProject/wiki/Activity-Diagrams)
 
-Activity diagrams per each use case (5 pts) designed in Visual Paradigm Online and the final pictures put on a wiki page (3 pts)
-
-That means there should be at least 5 activity diagrams
-
-[Architecture](https://github.com/caseyescovedo/cs690-finalProject/wiki/Architecture)
-
-A proper architecture is designed that matches the project (3 pts)
-
-It is designed with excalidraw and final pictures put on a wiki page (3 pts)
 
 
 
