@@ -39,6 +39,17 @@ Enter time:
 Create Meeting
 ```
 
+## Cancel Meeting
+```
+========================
+Cancel Meeting
+========================
+Choose a meeting to cancel:
+
+Monday, March 30, 2026 - 10am - Balloon Vendor
+Monday, March 30, 2026 - 11am - Budget Manager
+```
+
 ## Event Layout
 ```
 ========================
@@ -66,6 +77,19 @@ Enter name:
 Volunteers
 ========================
 Add Volunteer
+
+Mike
+Tracy
+John
+Allison
+```
+
+## Delete Volunteers
+```
+========================
+Delete Volunteers
+========================
+Select a volunteer to remove:
 
 Mike
 Tracy
@@ -122,6 +146,17 @@ Edit Tasks
 Confirm balloon vendor - In progress
 Hire security - Completed
 Order flowers - Incomplete
+```
+
+## Add Tasks
+```
+========================
+Add Tasks
+========================
+Enter name for task:
+
+Assign to Volunteer:
+Add Volunteer
 ```
 
 ## Edit Tasks
