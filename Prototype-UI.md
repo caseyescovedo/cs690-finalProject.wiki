@@ -8,7 +8,7 @@ Event Layout
 Volunteers
 Budget
 Notes
-
+```
 ========================
 Meetings
 ========================
@@ -99,4 +99,4 @@ Edit Tasks
 Change Status
 Assign to Volunteer
 Delete
-```
+
