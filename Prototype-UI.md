@@ -39,6 +39,8 @@ Enter time:
 Create Meeting
 ```
 
+## Event Layout
+```
 ========================
 Event Layout
 ========================
@@ -48,12 +50,18 @@ Assign:
 3 - EMPTY
 4 - EMPTY
 5 - Sound
+```
 
+## Assign Space
+```
 ========================
 Space 3
 ========================
 Enter name:
+```
 
+## Volunteers
+```
 ========================
 Volunteers
 ========================
@@ -63,7 +71,10 @@ Mike
 Tracy
 John
 Allison
+```
 
+## Budget
+```
 ========================
 Budget
 ========================
@@ -74,7 +85,10 @@ Food - 600
 Drinks - 200
 Sound - 500
 Security - 500
+```
 
+## Budget
+```
 ========================
 Budget
 ========================
@@ -84,7 +98,10 @@ Food - 600
 Drinks - 200
 Sound - 500
 Security - 500
+```
 
+## Budget Add Item
+```
 ========================
 Budget
 ========================
@@ -92,7 +109,10 @@ Add Item:
 
 Name:
 Amount:
+```
 
+## Tasks
+```
 ========================
 Tasks
 ========================
@@ -102,11 +122,15 @@ Edit Tasks
 Confirm balloon vendor - In progress
 Hire security - Completed
 Order flowers - Incomplete
+```
 
+## Edit Tasks
+```
 ========================
 Edit Tasks
 ========================
 Change Status
 Assign to Volunteer
 Delete
+```
 
