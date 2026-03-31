@@ -1,4 +1,4 @@
-
+```
 ========================
 Event Planning Manager
 ========================
@@ -9,13 +9,11 @@ Volunteers
 Budget
 Notes
 
-
 ========================
 Meetings
 ========================
 See Schedule
 Create Meeting
-
 
 ========================
 Schedule
@@ -26,8 +24,8 @@ Monday, March 30, 2026 - 11am - Budget Manager
 ========================
 Create Meeting
 ========================
-Enter name: 
-Enter day: 
+Enter name:
+Enter day:
 Enter time:
 Create Meeting
 
@@ -77,15 +75,13 @@ Drinks - 200
 Sound - 500
 Security - 500
 
-
 ========================
 Budget
 ========================
 Add Item:
 
-Name: 
+Name:
 Amount:
-
 
 ========================
 Tasks
@@ -97,12 +93,10 @@ Confirm balloon vendor - In progress
 Hire security - Completed
 Order flowers - Incomplete
 
-
 ========================
 Edit Tasks
 ========================
 Change Status
 Assign to Volunteer
 Delete
-
-
+```
