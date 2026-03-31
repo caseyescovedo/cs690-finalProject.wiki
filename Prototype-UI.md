@@ -1,3 +1,4 @@
+## Event Manager
 ```
 ========================
 Event Planning Manager
@@ -9,18 +10,26 @@ Volunteers
 Budget
 Notes
 ```
+## Meetings
+```
 ========================
 Meetings
 ========================
 See Schedule
 Create Meeting
+```
 
+## Schedule
+```
 ========================
 Schedule
 ========================
 Monday, March 30, 2026 - 10am - Balloon Vendor
 Monday, March 30, 2026 - 11am - Budget Manager
+```
 
+## Create Meeting
+```
 ========================
 Create Meeting
 ========================
@@ -28,6 +37,7 @@ Enter name:
 Enter day:
 Enter time:
 Create Meeting
+```
 
 ========================
 Event Layout
