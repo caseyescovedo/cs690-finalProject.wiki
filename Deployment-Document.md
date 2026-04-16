@@ -9,5 +9,5 @@ Double click the application "event" to run it on macOS
 Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) as needed
 Go inside the directory you have unzipped
 
-## Run the following command in terminal
-dotnet run
+
+If not using executable terminal file, download the code and run: dotnet run
