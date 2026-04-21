@@ -35,7 +35,8 @@ To create a meeting, go to **Layout -> Assign Space**, then follow the prompts. 
 To edit an existing meeting, go to **Layout -> Edit Space**, select the pace you want to change, then follow the prompts.
 
 ### Unassign Space
-To cancel a meeting, go to **Layout -> Unassign Space**, then select the space to unassign.
+To unassign a space, go to **Layout -> Unassign Space**, then select the space to unassign.
+
 ---
 
 ## Volunteers
