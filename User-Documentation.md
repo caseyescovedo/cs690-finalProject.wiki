@@ -21,6 +21,22 @@ To edit an existing meeting, go to **Meetings -> Edit Meeting**, select the meet
 To cancel a meeting, go to **Meetings -> Cancel Meeting**, then select the meeting to remove. The meeting will be deleted.
 
 ---
+## Booth Layout
+
+By following the menu system, this application allows you to assign, reassign, and unassign spaces in the booth layout. These options can be found under the Layout menu.
+
+### See Booth Layout
+To view all upcoming meetings, go to **Layout -> See Layout**. Each booth is displayed with its assignments
+
+### Assign Space
+To create a meeting, go to **Layout -> Assign Space**, then follow the prompts. You will be asked to select a space to assign. 
+
+### Edit Space
+To edit an existing meeting, go to **Layout -> Edit Space**, select the pace you want to change, then follow the prompts.
+
+### Unassign Space
+To cancel a meeting, go to **Layout -> Unassign Space**, then select the space to unassign.
+---
 
 ## Volunteers
 
