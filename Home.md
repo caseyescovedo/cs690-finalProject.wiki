@@ -1,4 +1,4 @@
-Welcome to the cs690-finalProject wiki!
+Welcome to the cs690-finalProject wiki! Latest release here: https://github.com/caseyescovedo/cs690-finalProject/releases/tag/Latest
 
 ## Scenario
 Scenario: A Day in the Life of Maya
